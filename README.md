@@ -1,5 +1,7 @@
 # Unified Military Analytics Dashboard
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen.svg)](http://Aditya2004.pythonanywhere.com)
+
 Unified Military Analytics Dashboard is a comprehensive web application designed to visualize, compare, and analyze military data. Built with a robust Flask backend and an interactive frontend, it provides deep insights into military capabilities, inequalities, and various metrics across different nations.
 
 ## 🚀 Features
